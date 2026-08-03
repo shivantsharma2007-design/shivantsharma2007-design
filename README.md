@@ -13,9 +13,9 @@
 * 🎓 Currently pursuing **B.Tech in Computer Science Engineering (2nd Year)**
 * 💻 Passionate about Software Development and Problem Solving
 * 🌱 Currently learning **Data Structures & Algorithms**
-* 🚀 Building projects to improve my development skills
-* 🔍 Interested in Web Development, AI, and Emerging Technologies
-* 📚 Always curious to learn and explore new tools
+* 🚀 Building projects to improve my programming and development skills
+* 🔍 Interested in Web Development, AI, and Modern Technologies
+* 📚 Always exploring new tools and technologies
 
 ## 🛠️ Skills & Technologies
 
@@ -48,44 +48,51 @@ A project exploring offline digital payment concepts and how UPI-like transactio
 **Tech Stack:**
 Java
 
-## 💡 Project Name
+## 💡 More Projects Coming Soon
 
-Short description of your project.
+Currently working on new projects to strengthen my development skills and create real-world applications.
 
-**Tech Stack:**
-Add technologies used here.
-
-## 🌱 Currently Learning
+# 🌱 Currently Learning
 
 * Data Structures & Algorithms
 * Competitive Programming
-* Full Stack Development
+* Web Development
 * Database Management Systems
 * Software Development Practices
+* Problem Solving
 
-## 📊 GitHub Stats
+# 📊 GitHub Stats
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api?username=shivantsharma2007-design&show_icons=true&theme=tokyonight"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivantsharma2007-design&theme=tokyonight"/>
 
 </p>
 
-## 🤝 Connect With Me
+# 🤝 Connect With Me
 
 <p align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://github.com/shivantsharma2007-design">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/kartik-sharma-b3b3a3395/">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=googlechrome"/>
+<a href="mailto:shivantsharma2007@gmail.com">
+<img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
 </a>
 
 </p>
+
+## 📞 Contact
+
+📧 Email: [shivantsharma2007@gmail.com](mailto:shivantsharma2007@gmail.com)
+📱 Mobile: 8384092361
 
 <div align="center">
 
