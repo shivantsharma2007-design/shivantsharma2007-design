@@ -1,6 +1,6 @@
 # HI, I'm Kartik Sharma 👋
 
-I'm  Computer Science Engineering student interested in software development, problem solving, web technologies, and AI. I enjoy learning by building projects and exploring new tools.
+I'm a Computer Science Engineering student interested in software development, problem solving, web technologies, and AI. I enjoy learning by building projects and exploring new tools.
 
 ## What I'm learning
 
